@@ -1,0 +1,60 @@
+# Python virtual environments & cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables & secrets (NEVER commit API keys or Wazuh credentials)
+.env
+.env.*
+!.env.example
+
+# Large model weights & GGUF/HuggingFace caches
+models/*.gguf
+models/*.bin
+models/*.safetensors
+models/*.pt
+models/*.pth
+models/*.onnx
+models/adapters/
+models/hf_cache/
+
+# Datasets (raw downloads, large CSV/JSONL/Parquet, private logs)
+datasets/raw/
+datasets/processed/
+datasets/*.csv
+datasets/*.tsv
+datasets/*.parquet
+datasets/*.jsonl
+datasets/*.zip
+datasets/*.tar.gz
+datasets/*.7z
+
+# Vector database & local embeddings index
+embeddings/chroma_db/
+embeddings/faiss_index/
+embeddings/*.sqlite3
+embeddings/*.db
+
+# Runtime reports, uploaded logs, & private incident summaries
+reports/*.json
+reports/*.md
+reports/*.pdf
+reports/*.html
+!reports/.gitkeep
+logs/
+*.log
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

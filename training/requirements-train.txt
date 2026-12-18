@@ -1,0 +1,10 @@
+# Optional fine-tuning dependencies (LoRA / QLoRA)
+# Note: On an 8 GB RAM CPU-only Windows machine, run QLoRA training on a free
+# GPU notebook (e.g., Google Colab T4 16 GB) using these packages, then export
+# the merged GGUF weights to run 100% locally via Ollama.
+transformers>=4.41.0
+datasets>=2.19.0
+peft>=0.11.1
+trl>=0.8.6
+accelerate>=0.30.1
+bitsandbytes>=0.43.1
